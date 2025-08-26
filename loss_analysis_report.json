@@ -1,0 +1,24 @@
+{
+    "total_samples": 480,
+    "anomaly_periods": [
+        {
+            "start_time": 0,
+            "start_value": 51654,
+            "max_value": 50950578,
+            "duration": 86220,
+            "end_time": 86220
+        }
+    ],
+    "loss_statistics": {
+        "total_anomaly_periods": 1,
+        "total_anomaly_time": 86220,
+        "anomaly_time_percentage": 100.0,
+        "average_anomaly_duration": 86220.0,
+        "max_anomaly_value": 50950578,
+        "min_anomaly_value": 50950578
+    },
+    "recommendations": [
+        "异常时间占比过高，建议检查网络配置",
+        "异常持续时间过长，建议检查设备状态"
+    ]
+}

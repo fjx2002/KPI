@@ -1,0 +1,258 @@
+{
+    "port_delays": {
+        "Port_1": {
+            "delay_seconds": 0.04585461788256984,
+            "delay_ms": 45.85461788256984,
+            "status": "normal"
+        },
+        "Port_2": {
+            "delay_seconds": 0.7368242751274511,
+            "delay_ms": 736.8242751274511,
+            "status": "high"
+        },
+        "Port_3": {
+            "delay_seconds": 0.9435051932136663,
+            "delay_ms": 943.5051932136663,
+            "status": "high"
+        },
+        "Port_4": {
+            "delay_seconds": 0.17394981370926466,
+            "delay_ms": 173.94981370926465,
+            "status": "normal"
+        },
+        "Port_5": {
+            "delay_seconds": 0.6084199386414927,
+            "delay_ms": 608.4199386414926,
+            "status": "high"
+        },
+        "Port_6": {
+            "delay_seconds": 0.884629822985422,
+            "delay_ms": 884.629822985422,
+            "status": "high"
+        },
+        "Port_7": {
+            "delay_seconds": 0.4768321138811342,
+            "delay_ms": 476.8321138811342,
+            "status": "normal"
+        },
+        "Port_8": {
+            "delay_seconds": 0.37873637789214587,
+            "delay_ms": 378.73637789214587,
+            "status": "normal"
+        },
+        "Port_9": {
+            "delay_seconds": 0.9746945887680596,
+            "delay_ms": 974.6945887680596,
+            "status": "high"
+        },
+        "Port_10": {
+            "delay_seconds": 0.6056966187382375,
+            "delay_ms": 605.6966187382376,
+            "status": "high"
+        },
+        "Port_11": {
+            "delay_seconds": 0.4829247507032429,
+            "delay_ms": 482.9247507032429,
+            "status": "normal"
+        },
+        "Port_12": {
+            "delay_seconds": 0.929977774519824,
+            "delay_ms": 929.977774519824,
+            "status": "high"
+        },
+        "Port_13": {
+            "delay_seconds": 0.7664033037967106,
+            "delay_ms": 766.4033037967106,
+            "status": "high"
+        },
+        "Port_14": {
+            "delay_seconds": 0.12582399371651598,
+            "delay_ms": 125.82399371651599,
+            "status": "normal"
+        },
+        "Port_15": {
+            "delay_seconds": 0.06891073385792967,
+            "delay_ms": 68.91073385792967,
+            "status": "normal"
+        },
+        "Port_16": {
+            "delay_seconds": 0.44450538121325234,
+            "delay_ms": 444.50538121325235,
+            "status": "normal"
+        },
+        "Port_17": {
+            "delay_seconds": 0.10743298588441663,
+            "delay_ms": 107.43298588441664,
+            "status": "normal"
+        },
+        "Port_18": {
+            "delay_seconds": 0.6081376131133932,
+            "delay_ms": 608.1376131133932,
+            "status": "high"
+        },
+        "Port_19": {
+            "delay_seconds": 0.2421375038786594,
+            "delay_ms": 242.1375038786594,
+            "status": "normal"
+        },
+        "Port_20": {
+            "delay_seconds": 0.3933716492679291,
+            "delay_ms": 393.3716492679291,
+            "status": "normal"
+        },
+        "Port_21": {
+            "delay_seconds": 0.531644578637155,
+            "delay_ms": 531.644578637155,
+            "status": "high"
+        },
+        "Port_22": {
+            "delay_seconds": 0.2380970134961844,
+            "delay_ms": 238.0970134961844,
+            "status": "normal"
+        },
+        "Port_23": {
+            "delay_seconds": 0.6124867096438376,
+            "delay_ms": 612.4867096438376,
+            "status": "high"
+        },
+        "Port_24": {
+            "delay_seconds": 0.40914839541409564,
+            "delay_ms": 409.14839541409566,
+            "status": "normal"
+        }
+    },
+    "delay_statistics": {
+        "total_ports": 24,
+        "average_delay": 0.4912560728326079,
+        "median_delay": 0.4798784322921886,
+        "std_delay": 0.2809346966313832,
+        "min_delay": 0.04585461788256984,
+        "max_delay": 0.9746945887680596,
+        "normal_delay_ports": 13,
+        "high_delay_ports": 11,
+        "very_high_delay_ports": 0
+    },
+    "delay_ranking": [
+        {
+            "port": "Port_9",
+            "delay": 0.9746945887680596,
+            "rank": 1
+        },
+        {
+            "port": "Port_3",
+            "delay": 0.9435051932136663,
+            "rank": 2
+        },
+        {
+            "port": "Port_12",
+            "delay": 0.929977774519824,
+            "rank": 3
+        },
+        {
+            "port": "Port_6",
+            "delay": 0.884629822985422,
+            "rank": 4
+        },
+        {
+            "port": "Port_13",
+            "delay": 0.7664033037967106,
+            "rank": 5
+        },
+        {
+            "port": "Port_2",
+            "delay": 0.7368242751274511,
+            "rank": 6
+        },
+        {
+            "port": "Port_23",
+            "delay": 0.6124867096438376,
+            "rank": 7
+        },
+        {
+            "port": "Port_5",
+            "delay": 0.6084199386414927,
+            "rank": 8
+        },
+        {
+            "port": "Port_18",
+            "delay": 0.6081376131133932,
+            "rank": 9
+        },
+        {
+            "port": "Port_10",
+            "delay": 0.6056966187382375,
+            "rank": 10
+        },
+        {
+            "port": "Port_21",
+            "delay": 0.531644578637155,
+            "rank": 11
+        },
+        {
+            "port": "Port_11",
+            "delay": 0.4829247507032429,
+            "rank": 12
+        },
+        {
+            "port": "Port_7",
+            "delay": 0.4768321138811342,
+            "rank": 13
+        },
+        {
+            "port": "Port_16",
+            "delay": 0.44450538121325234,
+            "rank": 14
+        },
+        {
+            "port": "Port_24",
+            "delay": 0.40914839541409564,
+            "rank": 15
+        },
+        {
+            "port": "Port_20",
+            "delay": 0.3933716492679291,
+            "rank": 16
+        },
+        {
+            "port": "Port_8",
+            "delay": 0.37873637789214587,
+            "rank": 17
+        },
+        {
+            "port": "Port_19",
+            "delay": 0.2421375038786594,
+            "rank": 18
+        },
+        {
+            "port": "Port_22",
+            "delay": 0.2380970134961844,
+            "rank": 19
+        },
+        {
+            "port": "Port_4",
+            "delay": 0.17394981370926466,
+            "rank": 20
+        },
+        {
+            "port": "Port_14",
+            "delay": 0.12582399371651598,
+            "rank": 21
+        },
+        {
+            "port": "Port_17",
+            "delay": 0.10743298588441663,
+            "rank": 22
+        },
+        {
+            "port": "Port_15",
+            "delay": 0.06891073385792967,
+            "rank": 23
+        },
+        {
+            "port": "Port_1",
+            "delay": 0.04585461788256984,
+            "rank": 24
+        }
+    ],
+    "recommendations": []
+}

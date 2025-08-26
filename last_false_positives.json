@@ -1,0 +1,238 @@
+{
+  "false_positives": [
+    72900
+  ],
+  "tolerance": 300,
+  "fault_records": [
+    {
+      "fault_id": 0,
+      "fault_type": "partial_loss",
+      "target": "flow",
+      "target_id": 3,
+      "severity": 0.8,
+      "start_time": 16800,
+      "end_time": 17889,
+      "duration": 1089,
+      "description": "流3部分丢包(80%)",
+      "_partial_loss_ratio": 0.8
+    },
+    {
+      "fault_id": 1,
+      "fault_type": "complete_loss",
+      "target": "flow",
+      "target_id": 4,
+      "severity": 0,
+      "start_time": 18494,
+      "end_time": 20507,
+      "duration": 2013,
+      "description": "流4完全丢包"
+    },
+    {
+      "fault_id": 2,
+      "fault_type": "partial_loss",
+      "target": "flow",
+      "target_id": 5,
+      "severity": 0.4,
+      "start_time": 22358,
+      "end_time": 24460,
+      "duration": 2102,
+      "description": "流5部分丢包(40%)",
+      "_partial_loss_ratio": 0.4
+    },
+    {
+      "fault_id": 3,
+      "fault_type": "complete_loss",
+      "target": "flow",
+      "target_id": 6,
+      "severity": 0,
+      "start_time": 25763,
+      "end_time": 27324,
+      "duration": 1561,
+      "description": "流6完全丢包"
+    },
+    {
+      "fault_id": 4,
+      "fault_type": "partial_loss",
+      "target": "flow",
+      "target_id": 7,
+      "severity": 0.8,
+      "start_time": 28912,
+      "end_time": 30297,
+      "duration": 1385,
+      "description": "流7部分丢包(80%)",
+      "_partial_loss_ratio": 0.8
+    },
+    {
+      "fault_id": 5,
+      "fault_type": "complete_loss",
+      "target": "flow",
+      "target_id": 8,
+      "severity": 0,
+      "start_time": 32453,
+      "end_time": 34319,
+      "duration": 1866,
+      "description": "流8完全丢包"
+    },
+    {
+      "fault_id": 6,
+      "fault_type": "partial_loss",
+      "target": "flow",
+      "target_id": 9,
+      "severity": 0.4,
+      "start_time": 38051,
+      "end_time": 39517,
+      "duration": 1466,
+      "description": "流9部分丢包(40%)",
+      "_partial_loss_ratio": 0.4
+    },
+    {
+      "fault_id": 7,
+      "fault_type": "complete_loss",
+      "target": "flow",
+      "target_id": 10,
+      "severity": 0,
+      "start_time": 40405,
+      "end_time": 42333,
+      "duration": 1928,
+      "description": "流10完全丢包"
+    },
+    {
+      "fault_id": 8,
+      "fault_type": "partial_loss",
+      "target": "flow",
+      "target_id": 11,
+      "severity": 0.8,
+      "start_time": 44178,
+      "end_time": 45283,
+      "duration": 1105,
+      "description": "流11部分丢包(80%)",
+      "_partial_loss_ratio": 0.8
+    },
+    {
+      "fault_id": 9,
+      "fault_type": "complete_loss",
+      "target": "flow",
+      "target_id": 12,
+      "severity": 0,
+      "start_time": 48158,
+      "end_time": 49521,
+      "duration": 1363,
+      "description": "流12完全丢包"
+    },
+    {
+      "fault_id": 10,
+      "fault_type": "partial_loss",
+      "target": "flow",
+      "target_id": 13,
+      "severity": 0.4,
+      "start_time": 52415,
+      "end_time": 53909,
+      "duration": 1494,
+      "description": "流13部分丢包(40%)",
+      "_partial_loss_ratio": 0.4
+    },
+    {
+      "fault_id": 11,
+      "fault_type": "complete_loss",
+      "target": "flow",
+      "target_id": 14,
+      "severity": 0,
+      "start_time": 54521,
+      "end_time": 56196,
+      "duration": 1675,
+      "description": "流14完全丢包"
+    },
+    {
+      "fault_id": 12,
+      "fault_type": "partial_loss",
+      "target": "flow",
+      "target_id": 15,
+      "severity": 0.8,
+      "start_time": 58786,
+      "end_time": 59454,
+      "duration": 668,
+      "description": "流15部分丢包(80%)",
+      "_partial_loss_ratio": 0.8
+    },
+    {
+      "fault_id": 13,
+      "fault_type": "complete_loss",
+      "target": "flow",
+      "target_id": 16,
+      "severity": 0,
+      "start_time": 62003,
+      "end_time": 63120,
+      "duration": 1117,
+      "description": "流16完全丢包"
+    },
+    {
+      "fault_id": 14,
+      "fault_type": "partial_loss",
+      "target": "flow",
+      "target_id": 17,
+      "severity": 0.4,
+      "start_time": 65475,
+      "end_time": 66952,
+      "duration": 1477,
+      "description": "流17部分丢包(40%)",
+      "_partial_loss_ratio": 0.4
+    },
+    {
+      "fault_id": 15,
+      "fault_type": "complete_loss",
+      "target": "flow",
+      "target_id": 18,
+      "severity": 0,
+      "start_time": 68608,
+      "end_time": 69505,
+      "duration": 897,
+      "description": "流18完全丢包"
+    },
+    {
+      "fault_id": 16,
+      "fault_type": "partial_loss",
+      "target": "flow",
+      "target_id": 19,
+      "severity": 0.8,
+      "start_time": 73537,
+      "end_time": 75367,
+      "duration": 1830,
+      "description": "流19部分丢包(80%)",
+      "_partial_loss_ratio": 0.8
+    },
+    {
+      "fault_id": 17,
+      "fault_type": "complete_loss",
+      "target": "flow",
+      "target_id": 20,
+      "severity": 0,
+      "start_time": 76971,
+      "end_time": 78110,
+      "duration": 1139,
+      "description": "流20完全丢包"
+    },
+    {
+      "fault_id": 18,
+      "fault_type": "partial_loss",
+      "target": "flow",
+      "target_id": 21,
+      "severity": 0.4,
+      "start_time": 80541,
+      "end_time": 81718,
+      "duration": 1177,
+      "description": "流21部分丢包(40%)",
+      "_partial_loss_ratio": 0.4
+    },
+    {
+      "fault_id": 19,
+      "fault_type": "complete_loss",
+      "target": "flow",
+      "target_id": 22,
+      "severity": 0,
+      "start_time": 83188,
+      "end_time": 84497,
+      "duration": 1309,
+      "description": "流22完全丢包"
+    }
+  ]
+}

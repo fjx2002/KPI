@@ -1,0 +1,70 @@
+{
+    "simulator": {
+        "N": 24,
+        "M": 1000,
+        "simulation_duration": 86400,
+        "sample_interval": 180,
+        "random_seed": 42
+    },
+    "traffic": {
+        "min_pps": 100,
+        "max_pps": 10000,
+        "change_interval_min": 20,
+        "change_interval_max": 60,
+        "change_probabilities": {
+            "no_change": 0.4,
+            "small_increase": 0.15,
+            "small_decrease": 0.15,
+            "medium_increase": 0.1,
+            "medium_decrease": 0.1,
+            "large_increase": 0.05,
+            "large_decrease": 0.05
+        },
+        "change_magnitudes": {
+            "small": [
+                0.05,
+                0.1
+            ],
+            "medium": [
+                0.1,
+                0.2
+            ],
+            "large": [
+                0.2,
+                0.4
+            ]
+        },
+        "flow_diversity": {
+            "constant_rate_ratio": 0.3,
+            "periodic_change_ratio": 0.4,
+            "random_change_ratio": 0.3,
+            "periodic_cycle": 3600,
+            "periodic_amplitude": 0.5
+        }
+    },
+    "fault_injection": {
+        "enabled": true,
+        "fault_types": {
+            "complete_loss": true,
+            "partial_loss": true,
+            "rate_anomaly": true
+        },
+        "fault_schedule": {
+            "interval": 3600,
+            "duration": 1800,
+            "max_faults": 24
+        }
+    },
+    "anomaly_detection": {
+        "window_size": 10,
+        "algorithm": "statistical",
+        "sensitivity": "medium",
+        "enter_threshold": 10,
+        "exit_threshold": 0.5
+    },
+    "congestion_detection": {
+        "window_size": 5,
+        "threshold": 0.8,
+        "max_capacity": 1000000
+    }
+}
